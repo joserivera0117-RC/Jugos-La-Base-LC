@@ -1,0 +1,292 @@
+{
+  "negocio": "Jugos La Base",
+  "nota": "PRECIOS REALES (MXN). La página NO lee este archivo: el menú vive en js/app.js (arreglos JUICES, SALADS y SPECIALS). Este menu.json es la copia de consulta y lo que exporta el panel Admin con 'Descargar menu.json'. Para cambiar un precio o un producto y que se vea en la página, cámbialo en js/app.js Y también aquí, para que no se desfasen.",
+  "whatsapp": "5543628190",
+  "whatsapp_link": "https://wa.me/525543628190",
+  "entrega": "Solo para recoger en local, sin entrega a domicilio",
+  "direccion": "Base poza-Honda ruta 58, Río Totolinga 1, Minas el Tecolote, 53697 Naucalpan de Juárez, Méx.",
+  "mapa": "https://maps.app.goo.gl/JwADYbsStfsTMq8U6?g_st=aw",
+  "pagos": [
+    "Tarjeta",
+    "Transferencia",
+    "Efectivo"
+  ],
+  "moneda": "MXN",
+  "jugos": [
+    {
+      "id": "verde",
+      "nombre": "Verde Clásico",
+      "categoria": "verdes",
+      "etiqueta": "El favorito",
+      "foto": "assets/jugo-verde-clasico.jpg",
+      "alt": "Vaso de jugo verde con espinaca y manzana verde",
+      "ingredientes": "Espinaca, manzana verde, pepino, apio, perejil, limón y jengibre",
+      "beneficio": "Ideal para empezar el día ligero y con fibra.",
+      "precio_500ml": 55,
+      "precio_1litro": 85
+    },
+    {
+      "id": "naranja",
+      "nombre": "Naranja Pura",
+      "categoria": "citricos",
+      "etiqueta": "Clásico",
+      "foto": "assets/jugo-naranja.jpg",
+      "alt": "Vaso de jugo de naranja recién exprimido con naranjas",
+      "ingredientes": "100% naranja Valencia recién exprimida, sin agua ni azúcar añadida",
+      "beneficio": "Vitamina C directa, tal cual sale de la fruta.",
+      "precio_500ml": 45,
+      "precio_1litro": 70
+    },
+    {
+      "id": "mandarina",
+      "nombre": "Mandarina de Temporada",
+      "categoria": "citricos",
+      "etiqueta": "De temporada",
+      "foto": "assets/jugo-mandarina.webp",
+      "alt": "Jugo de mandarina con mandarinas frescas alrededor",
+      "ingredientes": "Mandarina de temporada y un toque de limón para realzar el sabor",
+      "beneficio": "Dulce natural y muy aromática. Hasta agotar temporada.",
+      "precio_500ml": 50,
+      "precio_1litro": 78
+    },
+    {
+      "id": "antigripal",
+      "nombre": "Antigripal La Base",
+      "categoria": "especiales",
+      "etiqueta": "Refuerzo",
+      "foto": "assets/jugo-antigripal.jpg",
+      "alt": "Bebida antigripal con jengibre, limón y miel",
+      "ingredientes": "Naranja, guayaba, piña, jengibre, cúrcuma, limón y miel de abeja",
+      "beneficio": "El de batalla cuando sientes que te va a dar gripa.",
+      "precio_500ml": 60,
+      "precio_1litro": 90
+    },
+    {
+      "id": "vampiro",
+      "nombre": "Vampiro",
+      "categoria": "especiales",
+      "etiqueta": "Energía",
+      "foto": "assets/jugo-vampiro.webp",
+      "alt": "Jugo vampiro de betabel de color rojo intenso",
+      "ingredientes": "Betabel, zanahoria, naranja, manzana roja y apio",
+      "beneficio": "Color intenso y favorito antes de entrenar.",
+      "precio_500ml": 55,
+      "precio_1litro": 85
+    },
+    {
+      "id": "zanahoria",
+      "nombre": "Zanahoria Dorada",
+      "categoria": "citricos",
+      "etiqueta": "Vista y piel",
+      "foto": "assets/jugo-zanahoria-dorada.webp",
+      "alt": "Jugo de zanahoria y naranja con zanahorias frescas",
+      "ingredientes": "Zanahoria, naranja, jengibre y un toque de cúrcuma",
+      "beneficio": "Dulzor natural de la zanahoria con el toque cítrico.",
+      "precio_500ml": 50,
+      "precio_1litro": 75
+    },
+    {
+      "id": "pina",
+      "nombre": "Piña Tropical",
+      "categoria": "verdes",
+      "etiqueta": "Refrescante",
+      "foto": "assets/jugo-pina-tropical.jpg",
+      "alt": "Jugo de piña con piña fresca",
+      "ingredientes": "Piña, hierbabuena, pepino, limón y agua de coco",
+      "beneficio": "El más refrescante para días de calor.",
+      "precio_500ml": 52,
+      "precio_1litro": 80
+    },
+    {
+      "id": "toronja",
+      "nombre": "Toronja Rosa",
+      "categoria": "citricos",
+      "etiqueta": "Ligero",
+      "foto": "assets/jugo-toronja-rosa.webp",
+      "alt": "Jugo de toronja rosa con mitades de toronja y menta",
+      "ingredientes": "Toronja rosa, fresa, hierbabuena y limón",
+      "beneficio": "Ácido, fresco y ligero — perfecto en ayunas.",
+      "precio_500ml": 52,
+      "precio_1litro": 80
+    }
+  ],
+  "ensaladas_y_fruta_picada": [
+    {
+      "id": "fruta-base",
+      "nombre": "Fruta picada La Base",
+      "etiqueta": "Fruta picada",
+      "foto": "assets/fruta-picada-la-base.jpg",
+      "ingredientes": "Papaya, piña, guayaba, manzana, melón, plátano y limón",
+      "beneficio": "La clásica de la casa: dulce natural, fresca y ligera, con mucha fibra y vitamina C.",
+      "precio": 60
+    },
+    {
+      "id": "fruta-chile",
+      "nombre": "Fruta picada con chile y limón",
+      "etiqueta": "Fruta picada",
+      "foto": "assets/fruta-picada-chile-limon.webp",
+      "ingredientes": "Papaya, piña, jícama, manzana, limón y chile de árbol",
+      "beneficio": "Dulce, ácida y picosa: el antojo mexicano de siempre, con limón y chile de árbol al gusto.",
+      "precio": 65
+    },
+    {
+      "id": "bowl-granola",
+      "nombre": "Bowl de frutas con granola",
+      "etiqueta": "Bowl",
+      "foto": "assets/bowl-frutas-granola.jpg",
+      "ingredientes": "Papaya, plátano, uva, granola, chía, nuez y arándanos",
+      "beneficio": "Desayuno completo: fruta, fibra de la granola y la chía, y el crujido de la nuez.",
+      "precio": 70
+    },
+    {
+      "id": "verde-base",
+      "nombre": "Ensalada verde La Base",
+      "etiqueta": "Ensalada",
+      "foto": "assets/ensalada-verde-la-base.jpg",
+      "ingredientes": "Lechuga romana, espinaca, pepino, jitomate, zanahoria, aguacate y limón",
+      "beneficio": "Fresca y ligera: hierro de la espinaca, fibra y la grasa buena del aguacate.",
+      "precio": 75
+    },
+    {
+      "id": "betabel",
+      "nombre": "Ensalada de betabel con naranja y nuez",
+      "etiqueta": "Ensalada",
+      "foto": "assets/ensalada-betabel-naranja-nuez.webp",
+      "ingredientes": "Betabel, naranja, nuez, lechuga italiana y limón",
+      "beneficio": "Color y energía: el betabel con el cítrico de la naranja y el crujido de la nuez.",
+      "precio": 85
+    },
+    {
+      "id": "nopales",
+      "nombre": "Ensalada de nopales",
+      "etiqueta": "Ensalada",
+      "foto": "assets/ensalada-nopales.jpg",
+      "ingredientes": "Nopales, jitomate, cebolla morada, cilantro, limón y aguacate",
+      "beneficio": "La más mexicana y ligera: fibra del nopal, fresca y llenadora sin ser pesada.",
+      "precio": 70
+    },
+    {
+      "id": "jicama",
+      "nombre": "Ensalada de jícama con piña y pepino",
+      "etiqueta": "Ensalada",
+      "foto": "assets/ensalada-jicama-pina-pepino.jpg",
+      "ingredientes": "Jícama, piña, pepino, limón y chile serrano verde",
+      "beneficio": "Crujiente y refrescante: la jícama con piña, limón y un toque de chile serrano.",
+      "precio": 70
+    },
+    {
+      "id": "brocoli",
+      "nombre": "Ensalada de brócoli y coliflor",
+      "etiqueta": "Ensalada",
+      "foto": "assets/ensalada-brocoli-coliflor.jpg",
+      "ingredientes": "Brócoli, coliflor, zanahoria, chícharo y limón",
+      "beneficio": "Verdura suave y nutritiva: fibra, vitamina C y color en el plato.",
+      "precio": 75
+    },
+    {
+      "id": "lentejas",
+      "nombre": "Ensalada de lentejas con verduras",
+      "etiqueta": "Ensalada",
+      "foto": "assets/ensalada-lentejas-verduras.jpg",
+      "ingredientes": "Lentejas, jitomate, pepino, cebolla, cilantro, limón y aguacate",
+      "beneficio": "La que más llena: proteína y fibra de la lenteja, con aguacate y limón.",
+      "precio": 80
+    },
+    {
+      "id": "garbanzos",
+      "nombre": "Ensalada de garbanzos con aguacate",
+      "etiqueta": "Ensalada",
+      "foto": "assets/ensalada-garbanzos-aguacate.webp",
+      "ingredientes": "Garbanzos, jitomate, pepino, cebolla morada, perejil, limón y aguacate",
+      "beneficio": "Proteína vegetal con aguacate: fresca, completa y sin carne.",
+      "precio": 80
+    },
+    {
+      "id": "leonila",
+      "nombre": "Ensalada de mamá Leonila",
+      "etiqueta": "Receta familiar",
+      "foto": "assets/ensalada-mama-leonila.jpg",
+      "ingredientes": "Manzana picada, espinaca, arándanos, nuez y pera",
+      "beneficio": "La receta de mamá Leonila: dulce de la fruta, hierro de la espinaca y el crujido de la nuez. Elegante y ligera.",
+      "precio": 85
+    },
+    {
+      "id": "naranja-espinaca",
+      "nombre": "Naranja picada con espinaca",
+      "etiqueta": "Elegante",
+      "foto": "assets/ensalada-naranja-espinaca.webp",
+      "ingredientes": "Naranja, espinaca, arándanos, nuez, aguacate y limón",
+      "beneficio": "Cítrica y elegante: vitamina C de la naranja, hierro de la espinaca y la grasa buena del aguacate.",
+      "precio": 85
+    },
+    {
+      "id": "toronja-espinaca",
+      "nombre": "Toronja picada con espinaca",
+      "etiqueta": "Elegante",
+      "foto": "assets/ensalada-toronja-espinaca.webp",
+      "ingredientes": "Toronja, espinaca, arándanos, nuez, aguacate y limón",
+      "beneficio": "Ácida y refrescante: la toronja con la espinaca y el aguacate, con el crujido de la nuez.",
+      "precio": 85
+    },
+    {
+      "id": "pina-espinaca",
+      "nombre": "Piña picada con espinaca y nuez",
+      "etiqueta": "Elegante",
+      "foto": "assets/ensalada-pina-espinaca.jpg",
+      "ingredientes": "Piña, espinaca, arándanos, nuez y manzana",
+      "beneficio": "Dulce y tropical: la piña con la espinaca y la nuez, fresca y ligera.",
+      "precio": 80
+    },
+    {
+      "id": "papaya-espinaca",
+      "nombre": "Papaya picada con espinaca",
+      "etiqueta": "Elegante",
+      "foto": "assets/ensalada-papaya-espinaca.jpg",
+      "ingredientes": "Papaya, espinaca, arándanos, nuez y uva",
+      "beneficio": "Suave y dulce: la papaya con la espinaca y la nuez, con el toque fresco de la uva.",
+      "precio": 80
+    },
+    {
+      "id": "pera-lechuga",
+      "nombre": "Pera picada con lechuga italiana",
+      "etiqueta": "Elegante",
+      "foto": "assets/ensalada-pera-lechuga.jpg",
+      "ingredientes": "Pera, lechuga italiana, manzana, nuez, arándanos y limón",
+      "beneficio": "Elegante y suave: la pera con la manzana y la nuez, fresca y ligera.",
+      "precio": 85
+    }
+  ],
+  "especiales": [],
+  "adicionales": [
+    {
+      "id": "jengibre",
+      "nombre": "Extra jengibre",
+      "precio": 10
+    },
+    {
+      "id": "curcuma",
+      "nombre": "Extra cúrcuma",
+      "precio": 10
+    },
+    {
+      "id": "miel",
+      "nombre": "Miel de abeja",
+      "precio": 12
+    },
+    {
+      "id": "chia",
+      "nombre": "Chía",
+      "precio": 8
+    },
+    {
+      "id": "linaza",
+      "nombre": "Linaza",
+      "precio": 8
+    },
+    {
+      "id": "proteina",
+      "nombre": "Proteína vegetal",
+      "precio": 15
+    }
+  ]
+}

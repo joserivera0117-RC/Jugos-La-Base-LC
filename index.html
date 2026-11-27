@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="color-scheme" content="light dark"/>
+<link rel="icon" href="data:,"/>
+<title>Jugos La Base — Jugos naturales al momento</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css?v=hero-compact-5">
+</head>
+<body>
+<header class="hero" id="hero">
+  <canvas id="liquidCanvas" aria-hidden="true"></canvas>
+  <div class="hero-fallback" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <div class="topbar">
+      <img class="brand-logo" src="assets/logo-la-base.webp" alt="Logo de Jugos La Base: la O de Jugos es una rodaja de naranja, una corona pequeña arriba y la L y la e final de La Base en dorado miel" width="1498" height="739">
+      <span class="pill">📍 Solo para recoger en local</span>
+    </div>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p style="letter-spacing:.14em;font-weight:800;font-size:.85rem;color:#7d5204;margin-top:0;text-shadow:0 0 12px rgba(255,248,224,.95),0 0 26px rgba(255,244,205,.7)">100% NATURAL • HECHO AL MOMENTO</p>
+        <h1>Tu base de <em>energía</em> empieza con un jugo fresco.</h1>
+        <p class="lead">Verdes, cítricos y antigripales preparados al momento con fruta de temporada, y ensaladas y fruta picada fresca para acompañar. Sin jarabes, sin conservadores — solo lo que lleva cada producto, claro y en su carta.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-orange" href="#menu">Ver menú ↓</a>
+          <a class="btn btn-ghost" href="#especiales">⭐ Especiales</a>
+          <a class="btn btn-ghost" href="#ensaladas">🥗 Ensaladas y fruta</a>
+        </div>
+        <div class="meta-row"><span>⏱ Listo en 10–15 min</span><span>🥤 500 ml y 1 litro</span><span>💬 Pedido por WhatsApp</span></div>
+      </div>
+      <div class="swap-wrap">
+        <div class="swap-stage" id="swapStage" aria-label="Jugos destacados: desliza o arrastra una carta para ver la siguiente"></div>
+        <p class="swap-hint">Nuestros favoritos, recién preparados</p>
+        <div class="swap-nav" aria-label="Controles de jugos destacados">
+          <button class="swap-arrow" id="swapPrev" type="button" aria-label="Jugo destacado anterior">‹</button>
+          <div class="swap-dots" id="swapDots"></div>
+          <button class="swap-arrow" id="swapNext" type="button" aria-label="Jugo destacado siguiente">›</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="section" id="menu">
+  <h2>Menú de jugos</h2>
+  <p class="section-sub">Explora el menú, descubre sus ingredientes y elige cómo disfrutarlo.</p>
+  <div class="filters" id="filters">
+    <button class="active" data-filter="todos">Todos</button>
+    <button data-filter="verdes">Verdes</button>
+    <button data-filter="citricos">Cítricos</button>
+    <button data-filter="especiales">Especiales</button>
+  </div>
+  <div class="grid" id="juiceGrid"></div>
+</section>
+
+<section class="section" id="especiales" style="padding-top:0">
+  <h2>Especiales y ofertas</h2>
+  <p class="section-sub">Lo del día o de temporada, al momento y solo para recoger en local. Toca un especial para verlo grande, dejar tus sugerencias y agregarlo al mismo pedido.</p>
+  <div class="grid" id="specialGrid" style="margin-top:20px"></div>
+  <div class="special-empty" id="specialEmpty">⭐ Por el momento no hay especiales publicados.<br>Pregunta en el local por lo fresco del día — y aquí aparecerá en cuanto haya una oferta.</div>
+</section>
+
+<section class="section" id="ensaladas" style="padding-top:0">
+  <h2>Ensaladas y fruta picada</h2>
+  <p class="section-sub">Frescas y preparadas al momento. Elige tus favoritas y agrégalas a tu pedido.</p>
+  <div class="grid" id="saladGrid" style="margin-top:20px"></div>
+</section>
+
+<section class="section" id="favoritos" style="padding-top:0">
+  <h2>Tus favoritos</h2>
+  <p class="section-sub">Guarda aquí lo que más te gusta. Tus favoritos se conservan en este dispositivo.</p>
+  <div class="grid" id="favoritesGrid"></div>
+  <div class="special-empty" id="favoritesEmpty">Aún no tienes favoritos. Toca el corazón de un producto para guardarlo.</div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <h2>¿Cómo pides?</h2>
+  <p class="section-sub">Solo entrega en local — sin envíos a domicilio por ahora.</p>
+  <div class="how" style="margin-top:18px">
+    <div class="step"><b>01</b><h3>Abre y personaliza</h3><p>Toca un jugo o una ensalada y en su ventana elige cantidad, adicionales y cambios, y deja tus sugerencias para ese producto.</p></div>
+    <div class="step"><b>02</b><h3>Revisa tu pedido</h3><p>Tu orden se abre en su propia vista: jugos y ensaladas juntos, ajusta cantidades, quita lo que no va y deja tus sugerencias generales.</p></div>
+    <div class="step"><b>03</b><h3>Confirma por WhatsApp</h3><p>Tu pedido llega listo al <strong>55 4362 8190</strong> y pasas a recogerlo al local.</p></div>
+  </div>
+</section>
+
+<section class="section" id="visitanos" style="padding-top:0">
+  <h2>¿Dónde recoges?</h2>
+  <p class="section-sub">Todos los pedidos son solo para recoger en local. Aquí nos encuentras y así puedes pagar:</p>
+  <div class="visit-grid">
+    <div class="visit-card">
+      <h3>📍 Dirección</h3>
+      <p><strong>Base poza-Honda ruta 58, Río Totolinga 1, Minas el Tecolote, 53697 Naucalpan de Juárez, Méx.</strong></p>
+      <p>Solo para recoger en local — sin entrega a domicilio.</p>
+      <iframe class="location-map" title="Mapa de Jugos La Base" src="https://www.google.com/maps?q=Base%20Poza-Honda%20ruta%2058%2C%20R%C3%ADo%20Totolinga%201%2C%20Minas%20el%20Tecolote%2C%20Naucalpan%20de%20Ju%C3%A1rez&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <a class="maps-btn" href="https://maps.app.goo.gl/JwADYbsStfsTMq8U6?g_st=aw" target="_blank" rel="noopener">🗺️ Cómo llegar en Google Maps</a>
+    </div>
+    <div class="visit-card">
+      <h3>💳 Formas de pago</h3>
+      <p>Pagas al recoger tu pedido, como te quede mejor:</p>
+      <div class="pay-chips"><span>💳 Tarjeta</span><span>🏦 Transferencia</span><span>💵 Efectivo</span></div>
+      <p style="margin-top:12px">Haz tu pedido por WhatsApp al <strong>55 4362 8190</strong> y te confirmamos cuando esté listo.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;margin:0 0 6px;color:#fff">Jugos La Base</p>
+  <p style="margin:0 0 6px">Jugos naturales, ensaladas y fruta picada al momento · Solo para recoger en local · WhatsApp <a href="https://wa.me/525543628190" target="_blank" rel="noopener" style="text-decoration:underline;padding:8px 0;display:inline-block">55 4362 8190</a></p>
+  <p style="margin:0 0 6px">📍 Base poza-Honda ruta 58, Río Totolinga 1, Minas el Tecolote, 53697 Naucalpan de Juárez, Méx. · <a href="https://maps.app.goo.gl/JwADYbsStfsTMq8U6?g_st=aw" target="_blank" rel="noopener" style="text-decoration:underline;padding:8px 0;display:inline-block">Cómo llegar</a></p>
+  <p style="margin:0">💳 Aceptamos tarjeta, transferencia y efectivo</p>
+  <button class="admin-open-btn" id="adminOpenBtn" type="button">⚙ Admin</button>
+</footer>
+
+<button class="sticky-cart" id="stickyCart" type="button" aria-label="Ver mi pedido">
+  <span id="stickyText">0 productos · $0</span><span class="sc-cta">Ver mi pedido →</span>
+</button>
+
+<!-- ======== VENTANA DEL PRODUCTO ======== -->
+<div class="overlay" id="sheetOverlay"></div>
+<div class="sheet" id="productSheet" role="dialog" aria-modal="true" aria-label="Personaliza tu producto">
+  <div class="sheet-hero">
+    <img id="sheetImg" src="assets/jugo-verde-clasico.jpg" alt="Foto del producto elegido">
+    <button class="sheet-close" id="sheetClose" type="button" aria-label="Cerrar">✕</button>
+    <span class="sheet-price" id="sheetFromPrice"></span>
+  </div>
+  <div class="sheet-body">
+    <span class="tag" id="sheetTag"></span>
+    <h3 id="sheetName"></h3>
+    <p class="ingredients" id="sheetIngredients"></p>
+    <p class="benefit" id="sheetBenefit" style="margin-top:10px"></p>
+
+    <div class="opt-group" id="sheetSizeGroup">
+      <h4>Tamaño</h4>
+      <div class="chips" id="sheetSizes"></div>
+    </div>
+    <div class="opt-group" id="sheetPackagingGroup">
+      <h4>Presentación</h4><div class="chips" id="sheetPackaging"></div>
+    </div>
+
+    <div class="opt-group" id="sheetExtrasGroup">
+      <h4>Adicionales</h4>
+      <p>Elige los ingredientes adicionales que prefieras.</p>
+      <div class="chips" id="sheetExtras"></div>
+    </div>
+
+    <div class="opt-group" id="sheetTextureGroup">
+      <h4>Textura</h4>
+      <div class="chips" id="sheetTexture"></div>
+    </div>
+
+    <div class="opt-group">
+      <h4 id="sheetNoteTitle">Instrucciones para este producto</h4>
+      <p id="sheetNoteHint">Indica cualquier ingrediente que quieras omitir o ajuste que prefieras.</p>
+      <textarea id="sheetNote" placeholder="Ej. Sin piña ni arándanos; sin manzana, por favor."></textarea>
+    </div>
+
+    <div class="opt-group">
+      <h4>Cantidad</h4>
+      <div class="qty-big">
+        <button type="button" id="qtyMinus" aria-label="Quitar uno">−</button>
+        <span id="qtyVal">1</span>
+        <button type="button" id="qtyPlus" aria-label="Agregar uno">+</button>
+      </div>
+    </div>
+  </div>
+  <div class="sheet-foot">
+    <div class="sheet-total"><small>Total de este producto</small><span id="sheetTotal">$0</span></div>
+    <button class="add-order-btn" id="sheetAdd" type="button">Agregar a mi pedido ✓</button>
+  </div>
+</div>
+
+<!-- ======== VISTA DE MI PEDIDO ======== -->
+<div class="order-view" id="orderView" role="dialog" aria-modal="true" aria-label="Mi pedido">
+  <div class="ov-head">
+    <button class="ov-back" id="ovBack" type="button" aria-label="Volver al menú">←</button>
+    <div>
+      <h2>Mi pedido</h2>
+      <p>Pedido para recoger · Pago coordinado por WhatsApp</p>
+    </div>
+  </div>
+  <div class="ov-scroll">
+    <div class="ov-inner">
+      <div id="ovList"></div>
+      <div id="ovCheckout">
+        <div class="ov-totals">
+          <div class="row"><span>Subtotal</span><span id="ovSubtotal">$0</span></div>
+          <div class="row"><span>Recoger en local</span><span>Sin costo</span></div>
+          <div class="row grand"><span>Total estimado</span><span id="ovTotal">$0</span></div>
+        </div>
+        <div class="field"><label for="custName">Tu nombre *</label><input id="custName" placeholder="Ej. Jose" autocomplete="name"></div>
+        <div class="field"><label for="paymentMethod">Forma de pago</label><select id="paymentMethod"><option value="Efectivo">Efectivo</option><option value="Transferencia">Transferencia</option><option value="Tarjeta">Tarjeta</option></select></div>
+        <div class="field"><label for="pickupTime">¿A qué hora pasas? (opcional)</label><input id="pickupTime" placeholder="Ej. 9:30 am / en 20 minutos"></div>
+        <div class="field"><label for="comments">Sugerencias o comentarios generales</label><textarea id="comments" placeholder="Ej. Todo sin popote, paso en 15 minutos, me avisan cuando esté listo…"></textarea></div>
+        
+        <button class="wa-btn" id="sendWA" type="button">💬 Enviar pedido por WhatsApp · 55 4362 8190</button>
+        <p id="formMsg" style="color:#b42318;font-size:.92rem;min-height:20px;margin:8px 0 0"></p>
+  
+        <button class="continue-btn" id="ovContinue" type="button">← Seguir viendo el menú</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ======== ACCESO AL ADMINISTRADOR (pide la clave) ======== -->
+<div class="overlay" id="adminGateOverlay" style="z-index:64"></div>
+<div class="sheet admin-gate" id="adminGate" role="dialog" aria-modal="true" aria-label="Acceso al administrador" style="z-index:65">
+  <div class="sheet-body">
+    <span class="tag">Solo para ti</span>
+    <h3>Administrador</h3>
+    <p>Escribe tu clave para abrir el panel. Sin la clave no se muestra ningún control de administrador.</p>
+    <form id="adminGateForm" autocomplete="off">
+      <div class="field">
+        <label for="adminKeyInput">Clave de administrador</label>
+        <input id="adminKeyInput" type="password" placeholder="Tu clave" autocomplete="current-password">
+      </div>
+      <p class="admin-gate-error" id="adminGateError" role="alert"></p>
+      <div class="admin-gate-actions">
+        <button class="add-order-btn" id="adminGateSubmit" type="submit">Entrar al panel 🔓</button>
+        <button class="admin-gate-cancel" id="adminGateCancel" type="button">Cancelar</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- ======== PANEL DE ADMINISTRADOR ======== -->
+<div class="admin-view" id="adminView" role="dialog" aria-modal="true" aria-label="Panel de administrador">
+  <div class="ov-head">
+    <button class="ov-back" id="adminBack" type="button" aria-label="Volver">←</button>
+    <div>
+      <h2>Administrador</h2>
+      <p>Solo para ti: precios, productos y fotos</p>
+    </div>
+  </div>
+  <div class="ov-scroll">
+    <div class="ov-inner">
+      <div class="notice">🔑 <strong>Clave sencilla, no seguridad real:</strong> solo evita que un cliente entre por accidente; en una página estática la clave queda en el código y quien lo revise puede verla. Los cambios que hagas aquí <strong>solo se quedan en este navegador</strong> hasta que los exportes con <strong>Descargar menu.json</strong> o <strong>Copiar código JS</strong> al final y los pegues en tus archivos de VS Code antes de subirlos a GitHub y Vercel.</div>
+
+      <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.7rem;margin:26px 0 4px">Jugos</h3>
+      <p style="color:var(--muted);margin:0 0 14px;font-size:.92rem">Edita y deja el campo: el cambio se guarda al salir del campo. La foto acepta una ruta como <em>assets/jugo-verde-clasico.jpg</em>, una dirección https, o elige un archivo para previsualizarlo en esta sesión. Con <strong>Marcar agotado</strong> el producto se ve opaco en la página y nadie lo puede pedir; vuelve a tocarlo para ponerlo disponible.</p>
+      <div id="adminJuices"></div>
+
+      <div class="admin-add-box">
+        <h4 style="margin:0 0 10px">➕ Agregar un jugo nuevo</h4>
+        <div class="admin-grid">
+          <div class="field"><label for="newJuiceName">Nombre *</label><input id="newJuiceName" placeholder="Ej. Jugo de mango"></div>
+          <div class="field"><label for="newJuiceTag">Etiqueta</label><input id="newJuiceTag" placeholder="Ej. Nuevo"></div>
+          <div class="field"><label for="newJuiceP500">Precio 500 ml *</label><input id="newJuiceP500" type="number" min="0" step="1" placeholder="55"></div>
+          <div class="field"><label for="newJuiceP1000">Precio 1 litro *</label><input id="newJuiceP1000" type="number" min="0" step="1" placeholder="85"></div>
+          <div class="field full"><label for="newJuiceIng">Qué lleva *</label><input id="newJuiceIng" placeholder="Ej. Mango, naranja y limón"></div>
+          <div class="field full"><label for="newJuiceBen">Beneficio</label><input id="newJuiceBen" placeholder="Ej. Dulce y refrescante."></div>
+          <div class="field full"><label for="newJuiceImg">Foto (ruta o URL)</label><input id="newJuiceImg" placeholder="assets/jugo-verde-clasico.jpg"></div>
+          <div class="field"><label for="newJuiceCat">Categoría</label><select id="newJuiceCat"><option value="verdes">Verdes</option><option value="citricos">Cítricos</option><option value="especiales">Especiales</option></select></div>
+        </div>
+        <button class="wa-btn" id="addJuiceBtn" type="button" style="margin-top:14px">Agregar jugo al menú</button>
+        <p id="addJuiceMsg" style="color:#b42318;font-size:.92rem;min-height:20px;margin:8px 0 0"></p>
+      </div>
+
+      <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.7rem;margin:30px 0 4px">Ensaladas y fruta picada</h3>
+      <p style="color:var(--muted);margin:0 0 14px;font-size:.92rem">La ensalada va tal cual viene: aquí solo cambias nombre, qué lleva, precio y foto.</p>
+      <div id="adminSalads"></div>
+
+      <div class="admin-add-box">
+        <h4 style="margin:0 0 10px">➕ Agregar una ensalada o fruta nueva</h4>
+        <div class="admin-grid">
+          <div class="field"><label for="newSaladName">Nombre *</label><input id="newSaladName" placeholder="Ej. Ensalada de fresa con espinaca"></div>
+          <div class="field"><label for="newSaladTag">Etiqueta</label><input id="newSaladTag" placeholder="Ej. Elegante"></div>
+          <div class="field"><label for="newSaladPrice">Precio por orden *</label><input id="newSaladPrice" type="number" min="0" step="1" placeholder="80"></div>
+          <div class="field full"><label for="newSaladIng">Qué lleva *</label><input id="newSaladIng" placeholder="Ej. Fresa, espinaca, arándanos y nuez"></div>
+          <div class="field full"><label for="newSaladBen">Beneficio</label><input id="newSaladBen" placeholder="Ej. Fresca y ligera."></div>
+          <div class="field full"><label for="newSaladImg">Foto (ruta o URL)</label><input id="newSaladImg" placeholder="assets/jugo-verde-clasico.jpg"></div>
+        </div>
+        <button class="wa-btn" id="addSaladBtn" type="button" style="margin-top:14px">Agregar al menú de ensaladas</button>
+        <p id="addSaladMsg" style="color:#b42318;font-size:.92rem;min-height:20px;margin:8px 0 0"></p>
+      </div>
+
+      <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.7rem;margin:30px 0 4px">Especiales y ofertas</h3>
+      <p style="color:var(--muted);margin:0 0 14px;font-size:.92rem">Publica un especial con su nombre, qué lleva, precio y foto: aparece al momento en la sección <strong>Especiales y ofertas</strong> de la página y se puede pedir igual que lo demás. Quítalo con <strong>Quitar producto</strong> o márcalo agotado cuando se acabe.</p>
+      <div id="adminSpecials"></div>
+
+      <div class="admin-add-box">
+        <h4 style="margin:0 0 10px">➕ Agregar un especial u oferta</h4>
+        <div class="admin-grid">
+          <div class="field"><label for="newSpecialName">Nombre *</label><input id="newSpecialName" placeholder="Ej. 2×1 en jugo de naranja"></div>
+          <div class="field"><label for="newSpecialTag">Etiqueta</label><input id="newSpecialTag" placeholder="Ej. Solo hoy"></div>
+          <div class="field"><label for="newSpecialPrice">Precio *</label><input id="newSpecialPrice" type="number" min="0" step="1" placeholder="70"></div>
+          <div class="field full"><label for="newSpecialIng">Qué lleva / en qué consiste *</label><input id="newSpecialIng" placeholder="Ej. Dos vasos de 500 ml de naranja pura"></div>
+          <div class="field full"><label for="newSpecialBen">Descripción corta</label><input id="newSpecialBen" placeholder="Ej. Solo hoy, hasta agotar."></div>
+          <div class="field full"><label for="newSpecialImg">Foto (ruta o URL)</label><input id="newSpecialImg" placeholder="assets/jugo-verde-clasico.jpg"></div>
+        </div>
+        <button class="wa-btn" id="addSpecialBtn" type="button" style="margin-top:14px">Publicar especial</button>
+        <p id="addSpecialMsg" style="color:#b42318;font-size:.92rem;min-height:20px;margin:8px 0 0"></p>
+      </div>
+
+      <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.7rem;margin:30px 0 4px">Guardar en tus archivos</h3>
+      <p style="color:var(--muted);margin:0;font-size:.92rem">Descarga el menú completo como <strong>menu.json</strong> para tu carpeta de VS Code, o copia el código JS con los arreglos <strong>JUICES</strong>, <strong>SALADS</strong> y <strong>SPECIALS</strong> listos para pegar en tu <em>index.html</em>. Lo marcado como agotado se guarda como <em>soldOut: true</em>.</p>
+      <div class="admin-export">
+        <button class="btn-export-main" id="exportJsonBtn" type="button">⬇ Descargar menu.json</button>
+        <button class="btn-export-alt" id="exportJsBtn" type="button">📋 Copiar código JS</button>
+      </div>
+      <p id="exportMsg" style="color:var(--muted);font-size:.92rem;min-height:20px;margin:8px 0 0"></p>
+      <button class="continue-btn" id="adminClose2" type="button">← Volver a la tienda</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+
+
+  <script src="js/app.js?v=cart-favorites-1"></script>
+</body>
+</html>
+
+
+
