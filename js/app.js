@@ -615,7 +615,7 @@ function fallbackCopy(txt){
 
   const isMobile=window.innerWidth<560;
   /* Con 6 cartas el abanico se compacta para que quepa sin salirse */
-  const cardDistance=isMobile?15:34, verticalDistance=isMobile?15:30, skewAmount=5, delay=4000, dropY=isMobile?320:460;
+  const cardDistance=isMobile?5:8, verticalDistance=isMobile?8:10, skewAmount=2, delay=4600, dropY=isMobile?95:135;
   const config={ease:'elastic.out(0.6,0.9)',durDrop:1.35,durMove:1.35,durReturn:1.35,promoteOverlap:0.9,returnDelay:0.05};
   const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let order=cards.map((_,i)=>i); let tl=null; let interval=null;
@@ -650,7 +650,8 @@ function fallbackCopy(txt){
     ],{duration:1100, easing:'cubic-bezier(.34,1.56,.64,1)', fill:'forwards'});
     elFront.style.zIndex=1;
     rest.forEach((idx,i)=>{ const el=cards[idx]; const slot=makeSlot(i); el.style.zIndex=slot.zIndex; el.style.transition='transform 800ms cubic-bezier(.34,1.4,.64,1)'; el.style.transform=transformFor(slot); });
-    const finish=()=>{ elFront.style.transform=transformFor(backSlot); elFront.style.zIndex=backSlot.zIndex; if(order[0]===front){ order=[...rest,front]; } animating=false; updateDots(); };
+    let finished=false;
+    const finish=()=>{ if(finished)return; finished=true; elFront.style.transform=transformFor(backSlot); elFront.style.zIndex=backSlot.zIndex; if(order[0]===front){ order=[...rest,front]; } dropAnim.cancel(); animating=false; updateDots(); };
     dropAnim.onfinish=finish;
     setTimeout(()=>{ if(animating) finish(); },1250);
   }
